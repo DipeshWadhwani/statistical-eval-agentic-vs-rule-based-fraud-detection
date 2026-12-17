@@ -65,7 +65,7 @@ print(f"   Chi2 = {chi2:.4f}, dof = {dof}, p-value = {p_chi2:.4e} -> {'SIGNIFICA
 print("=================================================================")
 print("   OPERATING THRESHOLD SWEEP ON SAVED 'agent_score' (NO API CALLS) ")
 print("=================================================================")
-for thresh in [0.50, 0.40, 0.35, 0.30, 0.25]:
+for thresh in [0.50, 0.40, 0.35, 0.30, 0.25, 0.29, 0.28]:
     preds = (y_agent_score >= thresh).astype(int)
     tn, fp, fn, tp = confusion_matrix(y_true, preds).ravel()
     print(
