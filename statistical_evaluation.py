@@ -13,7 +13,7 @@ from sklearn.metrics import (
 # 1. Load saved benchmark results
 df = pd.read_csv("agentic_results_1000.csv")
 y_true = df["Class"].values
-y_agent_pred = df["agent_pred"].values
+y_agent_pred = (df["agent_score"].values >= 0.29).astype(int)
 y_agent_score = df["agent_score"].values
 
 # System A (Rule-Based Baseline) ground metrics on the same N = 1,000 stratified sample
